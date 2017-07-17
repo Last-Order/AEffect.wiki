@@ -12,3 +12,11 @@ npm install aeffect # for npm 4.0 and lower, a --save flag is required.
 ```
 
 ## Import AEffect to your effect script
+**JavaScript**
+```JavaScript
+let AEffect = require('aeffect');
+```
+**TypeScript**
+```TypeScript
+import AEffect from 'aeffect';
+```
